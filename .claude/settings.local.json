@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(command -v nvm)",
+      "Read(//Users/thiagobrito/.nvm/**)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(kill 27157)",
+      "Bash(pkill -f \"expo start --web --port 8085\")",
+      "Bash(xargs kill -9)",
+      "Bash(rm -rf /tmp/aequus-web-build; echo cleaned)"
+    ]
+  }
+}
