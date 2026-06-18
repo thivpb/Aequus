@@ -65,7 +65,7 @@ export function NutritionScreen() {
 
   return (
     <ScreenContainer
-      heroColors={colors.gradients.amber}
+      heroColors={colors.gradients.health}
       hero={
         <ScreenHero
           eyebrow="ALIMENTAÇÃO"

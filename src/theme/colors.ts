@@ -1,104 +1,110 @@
 /**
- * Paleta de cores do Aequus — tema ESCURO atmosférico, identidade "Índigo + Âmbar".
+ * Paleta de cores do Aequus — tema CLARO clínico, identidade "Azul médico + Água".
  *
- * Saímos do "fundo branco de mockup" para um ambiente escuro com camadas: um
- * navy índigo profundo no fundo, superfícies elevadas levemente translúcidas e
- * acentos índigo (marca) + âmbar (calor). Estados sempre têm cor sólida (texto/
- * ícone), versão "soft" (fundo escuro tingido) e borda — para badges, alertas e
- * cartões consistentes e legíveis no escuro.
+ * Estética healthtech: base clara (off-white levemente azulado), superfícies
+ * brancas, azul clínico como cor de marca e um verde-água como secundária.
+ * Os cabeçalhos (heros) usam gradientes azul/teal de tom médio para que o texto
+ * branco mantenha bom contraste, enquanto o restante do app fica claro e limpo.
+ *
+ * Cada estado (success/warning/danger/info) tem cor sólida (texto/ícone), versão
+ * "soft" (fundo claro tingido) e borda — para badges, alertas e cartões
+ * consistentes e legíveis.
  *
  * A escala "insulin" é usada pelo termômetro visual (azul = pouca, vermelho =
  * muita). É apenas uma representação VISUAL relativa dos registros do usuário,
  * nunca um julgamento médico.
  */
 export const colors = {
-  // Marca — índigo
-  primary: '#6366F1',
-  primaryDark: '#4F46E5',
-  primaryDeep: '#4338CA',
-  primaryBright: '#A5B4FC', // texto/realce sobre superfícies escuras
-  primarySoft: '#1E2440',
-  primaryBorder: '#39406B',
+  // Marca — azul clínico
+  primary: '#2563EB',
+  primaryDark: '#1D4ED8',
+  primaryDeep: '#1E40AF',
+  primaryBright: '#1D4ED8', // texto/realce de marca sobre superfícies claras
+  primarySoft: '#E8F2FF',
+  primaryBorder: '#C7DDFB',
 
-  // Acento — âmbar/dourado
-  accent: '#FBBF24',
-  accentDark: '#F59E0B',
-  accentSoft: '#2C2614',
-  accentBorder: '#4D4018',
+  // Acento — âmbar suave (destaques quentes pontuais)
+  accent: '#D97706',
+  accentDark: '#B45309',
+  accentSoft: '#FDF1DD',
+  accentBorder: '#F5DCB0',
 
-  // Secundária — céu/ciano
-  secondary: '#38BDF8',
-  secondaryDark: '#0EA5E9',
-  secondarySoft: '#0E2436',
-  secondaryBorder: '#1E4866',
+  // Secundária — verde/água médico
+  secondary: '#0E9F8E',
+  secondaryDark: '#0F766E',
+  secondarySoft: '#E3F6F3',
+  secondaryBorder: '#BCE7E1',
 
   // Fundos em camadas (do mais fundo ao mais alto)
-  background: '#0B0F1E',
-  backgroundDeep: '#070A14',
-  backgroundElevated: '#121829',
-  surface: '#161D31',
-  surfaceAlt: '#1C2438',
-  surfaceSoft: '#1C2438',
-  surfaceSunken: '#0F1525',
-  elevated: '#1B2236',
-  border: '#262F47',
-  borderStrong: '#3A4568',
+  background: '#F4F8FB',
+  backgroundDeep: '#EAF1F6',
+  backgroundElevated: '#FFFFFF',
+  surface: '#FFFFFF',
+  surfaceAlt: '#F1F6FA',
+  surfaceSoft: '#F1F6FA',
+  surfaceSunken: '#E8EFF4',
+  elevated: '#FFFFFF',
+  border: '#E2E8F0',
+  borderStrong: '#CBD8E3',
 
   // Estados de controle
-  disabled: '#2A3147',
-  disabledText: '#5B6684',
-  focus: '#8B93F8',
+  disabled: '#E5EAF0',
+  disabledText: '#9AA7B5',
+  focus: '#2563EB',
 
   // Texto
-  textPrimary: '#F4F6FC',
-  textSecondary: '#B6BFD8',
-  textMuted: '#7E89A6',
+  textPrimary: '#1F2937',
+  textSecondary: '#64748B',
+  textMuted: '#94A3B8',
   textOnPrimary: '#FFFFFF',
-  // Texto sobre superfícies escuras / gradientes da marca
+  // Texto sobre gradientes da marca (heros)
   textOnDark: '#FFFFFF',
-  textOnDarkMuted: 'rgba(255,255,255,0.76)',
-  textOnDarkFaint: 'rgba(255,255,255,0.58)',
+  textOnDarkMuted: 'rgba(255,255,255,0.86)',
+  textOnDarkFaint: 'rgba(255,255,255,0.70)',
 
-  // Estados — sólido (bright) / soft (fundo escuro) / borda
-  success: '#34D399',
-  successSoft: '#10271E',
-  successBorder: '#1E4D3A',
+  // Estados — sólido / soft (fundo claro tingido) / borda
+  success: '#15803D',
+  successSoft: '#E7F6EC',
+  successBorder: '#BBE6C7',
 
-  warning: '#FBBF24',
-  warningSoft: '#2C2614',
-  warningBorder: '#4D4018',
+  warning: '#B45309',
+  warningSoft: '#FBF0DD',
+  warningBorder: '#F3DCAE',
 
-  danger: '#F87171',
-  dangerSoft: '#2C1719',
-  dangerBorder: '#5A2A2D',
+  danger: '#DC2626',
+  dangerSoft: '#FCE9E9',
+  dangerBorder: '#F6C9C9',
 
-  info: '#60A5FA',
-  infoSoft: '#122236',
-  infoBorder: '#1F3E63',
+  info: '#0284C7',
+  infoSoft: '#E2F2FC',
+  infoBorder: '#BEE2F5',
 
   // Neutro para pílulas/badges sem semântica
-  neutralSoft: '#1C2438',
-  neutralBorder: '#2E3852',
+  neutralSoft: '#EEF3F7',
+  neutralBorder: '#DDE7EE',
 
   // Escala do termômetro de insulina (baixo -> alto)
   insulin: {
-    low: '#60A5FA', // azul
-    mediumLow: '#22D3EE', // ciano
-    medium: '#34D399', // verde
-    mediumHigh: '#FBBF24', // âmbar
-    high: '#F87171', // vermelho
+    low: '#3B82F6', // azul
+    mediumLow: '#0EA5E9', // ciano
+    medium: '#16A34A', // verde
+    mediumHigh: '#D97706', // âmbar
+    high: '#DC2626', // vermelho
   },
 
-  /** Gradientes reutilizáveis (arrays para expo-linear-gradient). */
+  /**
+   * Gradientes reutilizáveis (arrays para expo-linear-gradient).
+   * Tons médios o suficiente para manter texto branco legível nos heros.
+   */
   gradients: {
-    brand: ['#4338CA', '#4F46E5', '#6366F1'],
-    brandSoft: ['#312E81', '#4F46E5'],
-    amber: ['#F59E0B', '#FBBF24'],
-    pet: ['#6D28D9', '#7C3AED', '#A855F7'],
-    health: ['#0E7490', '#0EA5E9'],
-    night: ['#1E1B4B', '#312E81'],
-    insulin: ['#60A5FA', '#22D3EE', '#34D399', '#FBBF24', '#F87171'],
-    sheen: ['rgba(99,102,241,0.16)', 'rgba(99,102,241,0)'],
+    brand: ['#1D4ED8', '#2563EB', '#3B82F6'],
+    brandSoft: ['#2563EB', '#3B82F6'],
+    amber: ['#D97706', '#F59E0B'],
+    pet: ['#0F766E', '#0E9F8E', '#14B8A6'],
+    health: ['#0F766E', '#129B8B'],
+    night: ['#1E3A8A', '#2563EB'],
+    insulin: ['#3B82F6', '#0EA5E9', '#16A34A', '#D97706', '#DC2626'],
+    sheen: ['rgba(37,99,235,0.10)', 'rgba(37,99,235,0)'],
   },
 } as const;
 

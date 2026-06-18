@@ -40,7 +40,7 @@ export function PetCard({ pet, hideMessage }: PetCardProps) {
     pet.careLevel >= 70
       ? [colors.success, '#34D399']
       : pet.careLevel >= 40
-        ? [colors.primary, '#818CF8']
+        ? [colors.primary, '#60A5FA']
         : [colors.warning, colors.accent];
 
   return (

@@ -207,7 +207,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  itemIconActive: { backgroundColor: 'rgba(99,102,241,0.18)', borderColor: colors.primaryBorder },
+  itemIconActive: { backgroundColor: 'rgba(37,99,235,0.12)', borderColor: colors.primaryBorder },
   itemIconText: { fontSize: 19 },
   itemText: { flex: 1, gap: 1 },
   badge: {

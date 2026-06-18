@@ -26,40 +26,40 @@ export const radius = {
  */
 export const shadow = {
   subtle: {
-    shadowColor: '#000000',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.18,
-    shadowRadius: 6,
-    elevation: 2,
+    shadowColor: '#1E3A5F',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.06,
+    shadowRadius: 4,
+    elevation: 1,
   },
   card: {
-    shadowColor: '#000000',
-    shadowOffset: { width: 0, height: 12 },
-    shadowOpacity: 0.28,
-    shadowRadius: 24,
-    elevation: 6,
+    shadowColor: '#1E3A5F',
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.08,
+    shadowRadius: 16,
+    elevation: 3,
   },
   raised: {
-    shadowColor: '#000000',
-    shadowOffset: { width: 0, height: 18 },
-    shadowOpacity: 0.4,
-    shadowRadius: 34,
-    elevation: 12,
-  },
-  /** Halo índigo sob heros / botões primários. */
-  brand: {
-    shadowColor: '#4F46E5',
-    shadowOffset: { width: 0, height: 14 },
-    shadowOpacity: 0.45,
-    shadowRadius: 26,
-    elevation: 10,
-  },
-  /** Halo âmbar sob destaques quentes. */
-  accent: {
-    shadowColor: '#F59E0B',
+    shadowColor: '#1E3A5F',
     shadowOffset: { width: 0, height: 12 },
-    shadowOpacity: 0.4,
+    shadowOpacity: 0.12,
+    shadowRadius: 26,
+    elevation: 8,
+  },
+  /** Halo azul sutil sob heros / botões primários. */
+  brand: {
+    shadowColor: '#2563EB',
+    shadowOffset: { width: 0, height: 10 },
+    shadowOpacity: 0.22,
     shadowRadius: 20,
-    elevation: 9,
+    elevation: 6,
+  },
+  /** Halo âmbar sutil sob destaques quentes. */
+  accent: {
+    shadowColor: '#D97706',
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.18,
+    shadowRadius: 16,
+    elevation: 5,
   },
 } as const;

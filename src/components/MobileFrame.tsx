@@ -61,10 +61,10 @@ function clock(): string {
 const styles = StyleSheet.create({
   native: { flex: 1, backgroundColor: colors.background },
   webRoot: { flex: 1, backgroundColor: colors.backgroundDeep },
-  glow: { position: 'absolute', borderRadius: 9999, opacity: 0.45 },
-  glowIndigo: { width: 520, height: 520, backgroundColor: 'rgba(79,70,229,0.20)', top: -120, left: -60 },
-  glowAmber: { width: 360, height: 360, backgroundColor: 'rgba(245,158,11,0.10)', top: 60, right: -40 },
-  glowCyan: { width: 460, height: 460, backgroundColor: 'rgba(14,165,233,0.12)', bottom: -160, right: 40 },
+  glow: { position: 'absolute', borderRadius: 9999, opacity: 0.7 },
+  glowIndigo: { width: 520, height: 520, backgroundColor: 'rgba(37,99,235,0.08)', top: -120, left: -60 },
+  glowAmber: { width: 360, height: 360, backgroundColor: 'rgba(20,184,166,0.07)', top: 60, right: -40 },
+  glowCyan: { width: 460, height: 460, backgroundColor: 'rgba(2,132,199,0.06)', bottom: -160, right: 40 },
   stage: {
     flex: 1,
     alignItems: 'center',

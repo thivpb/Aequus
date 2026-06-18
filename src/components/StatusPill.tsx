@@ -20,7 +20,7 @@ export const TONES: Record<Tone, ToneStyle> = {
   warning: { bg: colors.warningSoft, fg: colors.warning, border: colors.warningBorder },
   danger: { bg: colors.dangerSoft, fg: colors.danger, border: colors.dangerBorder },
   info: { bg: colors.infoSoft, fg: colors.info, border: colors.infoBorder },
-  accent: { bg: colors.accentSoft, fg: colors.accent, border: colors.accentBorder },
+  accent: { bg: colors.accentSoft, fg: colors.accentDark, border: colors.accentBorder },
 };
 
 interface StatusPillProps {
